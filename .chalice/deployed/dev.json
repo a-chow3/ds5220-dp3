@@ -1,0 +1,27 @@
+{
+  "resources": [
+    {
+      "name": "ingest_price",
+      "resource_type": "lambda_function",
+      "lambda_arn": "arn:aws:lambda:us-east-1:288190174234:function:crypto-tracker-dev-ingest_price"
+    },
+    {
+      "name": "ingest_price-event",
+      "resource_type": "cloudwatch_event",
+      "rule_name": "crypto-tracker-dev-ingest_price-event"
+    },
+    {
+      "name": "api_handler",
+      "resource_type": "lambda_function",
+      "lambda_arn": "arn:aws:lambda:us-east-1:288190174234:function:crypto-tracker-dev"
+    },
+    {
+      "name": "rest_api",
+      "resource_type": "rest_api",
+      "rest_api_id": "zq0v5cidx7",
+      "rest_api_url": "https://zq0v5cidx7.execute-api.us-east-1.amazonaws.com/api/"
+    }
+  ],
+  "schema_version": "2.0",
+  "backend": "api"
+}
